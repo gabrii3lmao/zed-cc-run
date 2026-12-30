@@ -70,3 +70,8 @@ There are no banners: only compiler messages and program output are shown.
 - `code-runner.sh` — compile and run script
 - `install.py`, `install.sh` — installer
 - `tasks.json`, `keymap.json` — configuration templates
+- `LICENSE` — MIT license
+
+## License
+
+Released under the [MIT License](LICENSE).
