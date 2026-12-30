@@ -1,0 +1,21 @@
+[
+  {
+    "label": "Code Runner: Run C/C++ file",
+    "command": "sh",
+    "args": [
+      "$HOME/.config/zed/code-runner/code-runner.sh",
+      "$ZED_FILE"
+    ],
+    "tags": [
+      "c-main",
+      "cpp-main"
+    ],
+    "reveal": "always",
+    "hide": "never",
+    "save": "current",
+    "show_summary": false,
+    "show_command": false,
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false
+  }
+]
